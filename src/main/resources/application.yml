@@ -16,9 +16,9 @@ spring:
       client:
         registration:
           google:
-            client-id: <client-id>
-            client-secret: <client-secret>
-            authorization-grant-type: <type>
+            client-id: ${CLIENT_ID}
+            client-secret: ${CLIENT_SECRET}
+            authorization-grant-type: authorization_code
             scope:
               - openid
               - profile
@@ -37,7 +37,3 @@ logging:
     org.springframework.security: DEBUG
     org.springframework.security.oauth2: DEBUG
     com.mini.bank.services.CustomOAuth2UserService: DEBUG
-
-jwt:
-  secret_key: my-secret-key
-  expiration: 86400000 # 24 hours in milliseconds

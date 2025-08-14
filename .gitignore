@@ -19,6 +19,9 @@ target/
 *.iml
 *.ipr
 
+### dot env
+.env
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
